@@ -903,6 +903,34 @@ Choose a **Backup folder** if you want backups somewhere other than the data fol
 USB stick or a synced folder (Google Drive, OneDrive): every backup is copied there too, so a broken computer does not
 take your records with it. The section shows when the last backup was taken, and warns if one failed.
 
+### Several PCs in one shop
+
+Two counters, or a counter and the office PC, can share one shop: the same products, stock, customers, dues and
+bills on every PC. Sell 5 on one PC and every PC shows 5 fewer.
+
+![Settings: several PCs](images/settings-cluster.png)
+
+1. On the PC that stays on all day, open **Settings → Several PCs** and press **Make this the main PC**. It shows a
+   6-digit code.
+2. On each other PC, install Salezy (the same version), open **Settings → Several PCs**, press **Join a main PC…**,
+   pick the main PC from the list (or type its address, shown under the code), type the code and a name such as
+   "Front counter". That PC's own data is replaced by the shop's, and Salezy closes; start it again.
+
+Every PC keeps a full copy and keeps selling when the Wi-Fi drops or the main PC is switched off. A small screen
+icon in the top bar shows the state: green when the PC is in step, amber when it is working alone with changes
+waiting (they go across by themselves when the PCs meet again), red when this PC needs updating to the main PC's
+version.
+
+- Stock and balances add up: PC 1 sold 5 and PC 2 sold 3 while apart, so every PC shows 8 fewer.
+- Each PC numbers its own bills (counter 2's start with `2-`), so two PCs never give the same number.
+- If the same old bill or payment was changed on two PCs while they were apart, the later change is kept, the
+  earlier one is undone (its stock and money too), and it is listed under **Needs a look**. Check it and press
+  **Mark as seen**.
+- Each counter closes its own cash drawer in **Close the day**.
+- If the main PC breaks, open **Several PCs** on another PC and press **Make this the main PC**; then use **Join
+  another main PC…** with the new code on the others, including the old main PC when it comes back. Nothing a PC
+  sold in the meantime is lost.
+
 ## 47. Keyboard shortcuts
 
 **At the counter**
