@@ -766,7 +766,7 @@ made before you turn it on keep printing exactly as they did.
 4. Type the **Shop tax number** (GSTIN, STRN or TRN), the **NTN** in Pakistan, and the **Legal name** if it is not the
    shop name. In India the **State code** is read from the first two digits of the GSTIN; type it only if it differs.
 5. **Bill numbers:** keep **A new series every day**, or choose **One series per financial year** (April to March in
-   India, July to June in Pakistan) for numbers like 2526-00001 that never restart inside the year. Bills put on hold
+   India, July to June in Pakistan) for numbers like 2526-1 that never restart inside the year. Bills put on hold
    get their own HOLD- numbers, so holding and discarding a bill leaves no gap.
 6. **PDF invoice page:** A5 (as before) or A4.
 7. **Sale prices already include tax (MRP):** tick this when your prices are tax-inclusive. Salezy then takes the tax
@@ -812,9 +812,10 @@ With no users, Salezy opens straight to the counter. Add at least one user with 
 2. **Preview sample receipt** shows a receipt on screen.
 3. **Print test page** prints one.
 
-Choose the paper width (58 or 80 mm) and the label size for barcode labels here too. **How to print the receipt**
-matters for languages: a thermal printer can only print the alphabet inside it, so Urdu, Hindi, Bengali, Chinese and
-other scripts print as a picture. **Automatic** chooses for you.
+Choose the paper width (58 or 80 mm) and the label size for barcode labels here too. Under **How to print the
+receipt**, **Picture** (the usual choice) draws the receipt itself: a larger, clearer font, solid lines, long item names
+wrapped beside their prices, and any language, Urdu and Hindi included. **Text** sends only the letters and the printer
+uses its own small font; choose it only for a printer that prints pictures very slowly.
 
 On Windows, **System printer** works with any printer that has a Windows driver, including most thermal ones. **USB
 (ESC/POS)** talks to the printer directly; Windows needs the WinUSB driver for that.
@@ -997,7 +998,7 @@ Each screen lists its own shortcuts in the key strip at the bottom.
   [section 28](#28-correct-the-stock)), or turn on **Allow billing when stock is zero** in Settings.
 - **Nothing prints.** Open Settings, check the printer type and address, and press **Print test page**. If USB does not
   work on Windows, try **System printer** with the printer's own driver.
-- **Urdu or Hindi prints as question marks.** Set **How to print the receipt** to **Automatic** (see
+- **Urdu or Hindi prints as question marks, or the print is small.** Set **How to print the receipt** to **Picture** (see
   [section 41](#41-the-receipt-printer)).
 - **The phone cannot connect.** The phone must be on the same Wi-Fi as the counter. Open the address shown in the pairing
   window, accept the certificate warning, then type the six-digit code. If the camera does not open, the page must be
