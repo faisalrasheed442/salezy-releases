@@ -460,8 +460,8 @@ Only an admin can edit or cancel a bill.
 
 ## 25. Send a bill as a PDF or on WhatsApp
 
-- **Save PDF** (Ctrl+Shift+P) saves the bill as an A5 invoice PDF you can email, share or print on an ordinary
-  printer.
+- **Save PDF** (Ctrl+Shift+P) saves the bill as a full-page invoice PDF (A5, or A4 if you choose it in Settings →
+  Tax invoice) you can email, share or print on an ordinary printer.
 - **WhatsApp** (Ctrl+W) opens WhatsApp in your browser with a summary of the bill, addressed to the customer's phone
   number. You then press send in WhatsApp. This one needs the internet.
 
@@ -816,6 +816,16 @@ Choose the paper width (58 or 80 mm) and the label size for barcode labels here 
 receipt**, **Picture** (the usual choice) draws the receipt itself: a larger, clearer font, solid lines, long item names
 wrapped beside their prices, and any language, Urdu and Hindi included. **Text** sends only the letters and the printer
 uses its own small font; choose it only for a printer that prints pictures very slowly.
+
+### A4 or A5 invoices instead of receipts
+
+Shops that hand over a full-page bill (tiles, hardware, wholesale) can print one after every sale instead of the
+thermal receipt. Set **After each sale, print** to **An A4 invoice on an office printer** (or A5) and choose the
+**Office printer for invoices** (or leave it on the computer's default printer). The invoice has the shop's details,
+the invoice number and date, a box for the customer with their phone and address, numbered and shaded rows (Sr#, item,
+quantity, rate, discount, total), the gross total, discount and net total, the amount in words, signature lines and
+"Page 1 of 2" when a long bill runs on. **Ctrl+P** reprints it, and **Save PDF** saves the same page. The choice is
+kept on each computer, so the office PC can print invoices while the counter prints receipts.
 
 On Windows, **System printer** works with any printer that has a Windows driver, including most thermal ones. **USB
 (ESC/POS)** talks to the printer directly; Windows needs the WinUSB driver for that.
