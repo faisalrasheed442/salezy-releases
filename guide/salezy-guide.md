@@ -226,6 +226,9 @@ A bill is for a walk-in customer unless you choose one. Press **F6**, or click t
 
 1. Type part of the name or phone number, pick the customer and click **Select**. **New customer** (Ctrl+N) adds one;
    **Walk-in** (Ctrl+W) goes back to no customer.
+2. To put a walk-in customer's name on the bill without adding them to your customers, type the name and press
+   **Walk-in** (Ctrl+W). The receipt and the invoice show it, and you can find the bill by that name on the Bills
+   screen. A walk-in customer still cannot buy on credit.
 
 The customer's dues show under their name, and a customer can be set to get wholesale prices (see
 [section 15](#15-retail-and-wholesale-prices)).
@@ -1032,7 +1035,7 @@ want to keep.
 
 | Word | Means |
 |---|---|
-| **Walk-in** | A customer you do not record by name. |
+| **Walk-in** | A customer who is not in your customer list. You can still put their name on the bill. |
 | **Udhaar / credit** | Goods given now and paid for later; it adds to what the customer owes. |
 | **Dues** | What a customer owes you. |
 | **Payables** | What you owe your suppliers. |
