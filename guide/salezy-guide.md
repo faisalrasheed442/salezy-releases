@@ -142,6 +142,8 @@ The first time Salezy opens, it asks for a few details about your shop.
 8. Click **Start billing**.
 
 **Skip** keeps the sample products and opens the app; you can fill in your details later in **Settings** (Ctrl+8).
+When you are ready for your own products, **Settings → Backup & restore → Clear products and sample data…** removes
+the samples in one go (see [section 46](#46-your-data-and-backups)).
 
 ## 4. Logging in
 
@@ -484,6 +486,9 @@ Only an admin can edit or cancel a bill.
 3. Double-click a product, or press **Enter**, to edit it.
 4. **Adjust stock** (Ctrl+Shift+A): see [section 28](#28-correct-the-stock).
 5. **Labels** (Ctrl+L): see [section 29](#29-barcode-labels).
+6. **Delete** (Del) removes the selected products, with their batches and stock. A product that is already on a bill,
+   purchase or quotation is hidden instead, with its stock set to 0, so those records stay as they were; you find it
+   under **Inactive**. Its barcode and short code are freed for the product that replaces it.
 
 Stock in amber is at or under its low-stock alert.
 
@@ -498,7 +503,9 @@ Fill in what you need; only the **Name** and **Sale price** are required. The re
 - **Cost price**, **Sale price**, **Wholesale price** and **MRP**. Profit in the reports uses the cost.
 - **Stock quantity** and **Low-stock alert at**.
 - In a medical store: the **Generic / salt name**, **Loose units per pack** (for example 10 tablets in a strip), the
-  batch and expiry, and **Scheduled / prescription-only drug**.
+  batch and expiry, and **Scheduled / prescription-only drug**. A medicine kept in several batches shows them in a
+  table: change a batch's number, expiry or quantity there, **Add batch** for a new one, or **Remove batch**. The stock
+  is the total of the batches.
 - In a clothing shop: type the sizes and colours (comma separated) to create one product for each combination.
 - In a sanitary and hardware shop: the units include **length**, **ft** and **set**. Set **Feet or metres per length**
   (for example 20) and the **Cut unit** (ft or meter) to sell a pipe whole or cut. Type the sizes and the classes or
@@ -521,7 +528,9 @@ Select the product and click **Adjust stock** (Ctrl+Shift+A).
 
 1. Type the quantity you actually have and click **OK**.
 
-A medicine kept in batches gets its stock from purchases instead (see [section 34](#34-enter-a-suppliers-invoice)).
+A medicine kept in batches is corrected batch by batch in the product itself (see
+[section 27](#27-add-or-edit-a-product)), and new stock comes in through purchases (see
+[section 34](#34-enter-a-suppliers-invoice)).
 
 ## 29. Barcode labels
 
@@ -916,6 +925,12 @@ months.
 Choose a **Backup folder** if you want backups somewhere other than the data folder. Set a **Second copy folder** on a
 USB stick or a synced folder (Google Drive, OneDrive): every backup is copied there too, so a broken computer does not
 take your records with it. The section shows when the last backup was taken, and warns if one failed.
+
+**Clear products and sample data…** empties the product list so you can enter your own: every product with its
+batches, expiry dates and stock, and the categories left empty. Tick **Also remove customers and suppliers who have no
+bills and owe nothing** to clear the sample customers and suppliers too. A backup is taken first, so **Restore from
+backup…** brings everything back. A product already on a bill is hidden rather than deleted, so your old bills stay as
+they were.
 
 ### Several PCs in one shop
 
