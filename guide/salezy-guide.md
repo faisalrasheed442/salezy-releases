@@ -244,13 +244,17 @@ part payment, press **Card / Udhaar / Split** (F10).
 
 1. Choose how they pay: **Cash**, **Card**, **Wallet / UPI** or **Credit (Udhaar)**. Alt+1 to Alt+4 do the same.
 2. For cash, type the **Amount received**. Salezy shows the change to give back.
-3. Or click one of the quick amounts, such as **Exact** or the next round note.
+3. Or click one of the quick amounts, such as **Exact** or the next round note: the next 500, 1,000 and 5,000 in
+   rupees; in other currencies the notes that suit the bill (a $53 bill offers $55, $60 and $100).
 4. Tick **Print receipt** (Alt+P) to print it.
 5. Click **Complete sale**, or press **Enter**.
 
 For card and wallet payments you can type a reference, such as the last 4 digits of the card. If the customer pays less
 than the total, tick **Put the rest of this bill on the customer's credit (udhaar)**: what they paid is taken, and the
 rest goes on their credit. This needs a customer (F6); a walk-in customer must pay the full amount.
+
+In shops that do not bill in Pakistani or Indian rupees, Salezy says **Credit** instead of Udhaar, **Wallet** instead
+of Wallet / UPI, and **List price** instead of MRP.
 
 After saving, the bill number and total appear under the keys, and **Ctrl+P** reprints that last bill.
 
@@ -759,7 +763,9 @@ The day close prints as a Z report and is kept in **Day closes** on the Reports 
   example a tax number) and the receipt footer.
 - **Billing:** the shop type, a prefix for bill numbers, the currency and its symbol, and these switches: show batch and
   expiry fields in any shop, add tax to bills (using each product's tax %), allow billing when stock is zero, print a
-  receipt after every sale, and show the quick items under the bill.
+  receipt after every sale, show the quick items under the bill, and **Round each bill to a whole amount** (23.50
+  becomes 24). Rounding starts on for rupees and taka and off for currencies with cents such as dollars, euros and
+  pounds; a shop that set up Salezy before 1.9.6 keeps rounding on until it changes it here.
 - **Financial year starts:** the month your financial year begins. **Auto** uses April in India, July in Pakistan and
   January everywhere else. Analytics compares financial years from this month, and a bill series per financial year
   starts again on it.
